@@ -1,5 +1,4 @@
 <script>
-import cynthiaSuardImg from '@/assets/cynthia-suard.png'
 import alexandreLebougautImg from '@/assets/alexandre-lebougaut.png'
 import alexisRousselinImg from '@/assets/alexis-rousselin.png'
 import vincentRatelImg from '@/assets/vincent-ratel.png'
@@ -9,26 +8,31 @@ import margotRousselinImg from '@/assets/margot-rousselin.png'
 import margotDelaunayImg from '@/assets/margot-delaunay.png'
 import cyprienMalherbeImg from '@/assets/cyprien-malherbe.png'
 import sebastienAndreImg from '@/assets/sebastien-andre.png'
+import perrineRatelImg from '@/assets/perrine-ratel.png'
 import geraldVigerImg from '@/assets/gerald-viger.png'
-import mickaelSuardImg from '@/assets/mickael-suard.png'
+import adenoraPetitImg from '@/assets/adenora-petit.jpg'
+import vincentFlamentImg from '@/assets/vincent-flament.jpg'
+import guyBoulnoisImg from '@/assets/guy-boulnois.jpg'
 
 export default {
   name: 'Chart',
   data() {
     return {
       team: [
-        { name: 'Cynthia Suard', role: 'Présidente / Entraîneur jeunes / BF5', organization: 'Bureau', image: cynthiaSuardImg },
+        { name: 'Margot Delaunay', role: 'Présidente & responsable des inscriptions et de commande des tenues', organization: 'Bureau', image: margotDelaunayImg },
         { name: 'Alexandre Lebougault', role: 'Vice président / Responsable partenaires', organization: 'CODIR', image: alexandreLebougautImg },
         { name: 'Alexis Rousselin', role: 'Responsable planification des entraînements et organisations sportives / Entraîneur jeunes et adultes / BF3 / BNSSA', organization: 'CODIR', image: alexisRousselinImg },
         { name: 'Vincent Ratel', role: 'Responsable événements club / Entraîneur renforcement musculaire', organization: 'CODIR', image: vincentRatelImg },
         { name: 'Vincent Petit', role: 'Trésorier / Entraîneur jeunes et adultes / BF2', organization: 'Bureau', image: vincentPetitImg },
-        { name: 'Elise Rousselin', role: "Secrétaire de l'école de triathlon / Responsable groupe éveils", organization: 'CODIR', image: eliseRousselinImg },
+        { name: 'Elise Rousselin', role: "Secrétaire / Responsable groupe éveils", organization: 'Bureau', image: eliseRousselinImg },
+        { name: 'Perrine Ratel', role: "", organization: 'CODIR', image: perrineRatelImg },
+        { name: 'Guy Boulnois', role: "Responsable déplacements", organization: 'CODIR', image: guyBoulnoisImg },
         { name: 'Margot Rousselin', role: 'Responsable communication / Entraîneur jeunes / BF2', organization: 'CODIR', image: margotRousselinImg },
-        { name: 'Margot Delaunay', role: 'Secrétaire & responsable des inscriptions et de commande des tenues', organization: 'Bureau', image: margotDelaunayImg },
         { name: 'Cyprien Malherbe', role: 'Responsable web', organization: 'Support', image: cyprienMalherbeImg },
-        { name: 'Sébastien André', role: 'BF5 BNSSA', organization: 'Support', image: sebastienAndreImg },
+        { name: 'Sébastien André', role: 'BF5 / BNSSA', organization: 'Support', image: sebastienAndreImg },
+        { name: 'Vincent Flament', role: "Entraîneur jeunes / BF2", organization: 'Support', image: vincentFlamentImg },
+        { name: 'Adénora Petit', role: "Module santé / BF2", organization: 'Support', image: adenoraPetitImg },
         { name: 'Gérald Viger', role: 'BNSSA', organization: 'Support', image: geraldVigerImg },
-        { name: 'Mickael Suard', role: 'Responsable Grand Prix / BF5', organization: 'CODIR', image: mickaelSuardImg },
       ]
     }
   },

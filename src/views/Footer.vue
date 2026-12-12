@@ -1,11 +1,15 @@
 <script>
 import fouleesImg from '../assets/foulees.png'
+import toutUnFromageImg from '../assets/tout-un-fromage.png'
+import villeDeGailonImg from '../assets/ville-de-gaillon.jpg'
 
 export default {
   name: 'Footer',
   data() {
     return {
-      fouleesImg
+      fouleesImg,
+      villeDeGailonImg,
+      toutUnFromageImg
     }
   }
 }
@@ -37,18 +41,40 @@ export default {
           </v-btn>
         </v-col>
 
-        <!-- Section 2: Partenaire -->
+        <!-- Section 2: Partenaires -->
         <v-col class="footer-col text-center">
-          <h4 class="white--text">Notre partenaire</h4>
-          <a href="https://foulees.com/-louviers-" target="_blank">
-            <v-img
-              :src="fouleesImg"
-              alt="Partenaire Foulées"
-              max-width="120"
-              class="mx-auto hover-zoom"
-              contain
-            />
-          </a>
+          <h4 class="white--text mb-3">Nos partenaires</h4>
+
+          <!-- Conteneur Flexbox pour aligner les logos côte à côte -->
+          <div class="partners-container">
+            <a href="https://foulees.com/-louviers-" target="_blank">
+              <v-img
+                :src="fouleesImg"
+                alt="Partenaire Foulées"
+                width="90"
+                class="hover-zoom"
+                contain
+              />
+            </a>
+            <a href="https://www.facebook.com/toutunfromage27/?locale=fr_FR" target="_blank">
+              <v-img
+                :src="toutUnFromageImg"
+                alt="Tout un fromage"
+                width="90"
+                class="hover-zoom"
+                contain
+              />
+            </a>
+            <a href="https://www.gaillon.fr/" target="_blank">
+              <v-img
+                :src="villeDeGailonImg"
+                alt="Ville de Gaillon"
+                width="90"
+                class="hover-zoom"
+                contain
+              />
+            </a>
+          </div>
         </v-col>
 
         <!-- Section 3: Droite -->
@@ -64,6 +90,14 @@ export default {
 </template>
 
 <style scoped>
+.partners-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem; /* Espace entre les logos */
+  flex-wrap: wrap; /* Passe à la ligne proprement si l'écran est très petit */
+}
+
 .developped-by {
   color: white;
   font-size: xx-small;
@@ -97,8 +131,8 @@ export default {
     font-size: small;
   }
 
-  .footer-col v-img {
-    max-width: 80px !important;
+  .partners-container {
+    gap: 1rem;
   }
 }
 </style>
